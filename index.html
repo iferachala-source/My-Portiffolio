@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <title>Ifera Chala | Portfolio</title>
+ <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4e5;
+            color:#333;
+        }
+
+        header{
+            background:#1e90ff;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#222;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+        }
+
+        section{
+            padding:40px;
+            text-align:center;
+        }
+
+        .card{
+            background:rgb(255, 255, 200);
+            margin:20px auto;
+            padding:25px;
+            max-width:600px;
+            border-radius:10px;
+            box-shadow:0 0 30px gray;
+        }
+
+        .skills span{
+            display:inline-block;
+            background:#1edaff;
+            color:white;
+            padding:10px;
+            margin:5px;
+            border-radius:10px;
+        }
+
+        button{
+            background:#1e90ff;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            cursor:pointer;
+            border-radius:5px;
+            text-align:center;
+             display:flex;
+    justify-content:center;
+
+            
+        }
+        button:active{
+          background-color:green;
+          color:red;
+        }
+        button:hover{
+          background-color:hotpink;
+          color:chartreuse;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+
+    </style>
+</head>
+<body>
+
+  <header>
+<h1>Ifera Chala | Computer Science Student at Hawassa University | </h1>
+  </header>
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+  <a href="#skills">Skills</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+  <h2>About Me</h2>
+  <p>
+    I am a computer science student at Hawassa University, passionate about Web-development and problem-solving.
+  </p>
+  </div>
+</section>
+
+<section id ="projects">
+  <div class ="card">
+    <h2> My Projects</h2>
+    <p>✔ Personal Portfolio Website</p>
+    <p>✔ Database Projects</p>
+    <p>✔ Simple Business Website</p>
+
+  </div>
+</section>
+ 
+<section id="skills">
+
+<div class="card">
+
+<h2>My Skills</h2>
+
+<div class="skills">
+
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Database</span>
+<span>Networking</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section id ="contact">
+  <div class="card">
+    <h2> Contact me </h2>
+    <p>Email: iferachala@gmail.com</p>
+    <p>Phone: +251-955-535361</p>
+  </div>
+</section>
+
+<br>
+
+<button onclick="hello()">Say Hello</button>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Ifera Chala</p>
+
+</footer>
+
+
+
+<script>
+
+function hello(){
+    alert("Thanks for visiting my portfolio!");
+}
+
+</script>
+
+</html>
